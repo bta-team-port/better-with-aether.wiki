@@ -1,0 +1,4 @@
+# Animals
+# Ambient
+# Hostile
+# Bosses
