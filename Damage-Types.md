@@ -1,0 +1,2 @@
+# Lightning Damage
+# Holy Damage
