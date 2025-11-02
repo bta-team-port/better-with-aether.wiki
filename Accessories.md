@@ -1,5 +1,9 @@
 # Gloves
 # Cape
+## Agility cape
+## Swet Cape
+## Invisibility cloak
+## Dev cape
 # Trinkets
 ## Pendant
 ## Regenration Stone
