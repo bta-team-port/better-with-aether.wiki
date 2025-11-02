@@ -7,6 +7,7 @@
 ### White moa
 ### Black moa
 # Ambient
+## Silver Fireflies
 ## Whirly
 # Hostile
 ## Zephyr
